@@ -18,7 +18,7 @@ path = "src/main.rs"
 [dependencies]
 anyhow = "1.0"
 clap = { version = "4.5", features = ["derive", "env"] }
-oxc_allocator = "0.152"
+oxc_allocator = "0.160"
 oxc_ast = "0.152"
 oxc_parser = "0.152"
 oxc_span = "0.152"
